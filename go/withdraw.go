@@ -221,7 +221,7 @@ func main() {
 -----END EC PRIVATE KEY-----`)
 
 	merchantID := "merchant_id"
-	graphqlURL := "https://merchant-staging.blockclear.io/gql"
+	graphqlURL := "https://crypto-staging.blockclear.io/gql"
 
 	in := Input{
 		ReferenceID: "ref-123",
